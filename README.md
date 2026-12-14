@@ -8,5 +8,5 @@
 
 Verification links available on request.
 
-[LinkedIn](https://linkedin.com/in/akhil-singh-product-leader) · \[Portfolio](https://akhilkrsingh-aipm.pages.dev) · [GitHub](https://github.com/akhilkrsingh-aipm)
+[LinkedIn](https://linkedin.com/in/akhil-singh-product-leader) · \[[Portfolio](https://portfolio.akhilkrsingh.workers.dev/)] · [GitHub](https://github.com/akhilkrsingh-aipm)
 
